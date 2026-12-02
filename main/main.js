@@ -10,7 +10,6 @@ const USER_ID_INPUT = document.getElementById('userID');
 const SEND_FRIEND_REQUEST_BUTTON = document.getElementById('sendFriendRequest');
 
 handleJWT.setJWTRefreshSchedule();
-console.log(getCookie('asd'));
 
 API.GETRequest('/relation/invite/initial', getCookie('access_tkn')).then(res => {
     console.log(res);

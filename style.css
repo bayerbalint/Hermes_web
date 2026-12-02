@@ -1,9 +1,19 @@
 :root{
-    --PrimaryBackgroundColor: #353535;
+    --PrimaryBackgroundColor: #f3f4f7;
     --SecondaryBackgroundColor: #f2edff;
-    --TextColor: #ffffff;
-    --SurfaceColor: #151321; 
-    --NavigationTextColor: #517df5;
+    --DarkTextColor: #1a2133;
+    --LightTextColor: #c9d0e0;
+    --SurfaceColor: #1a172b; 
+    --NavigationTextColor: #4073ff;
+    --ink: #141a2a;
+    --ink-2: #1d2539;
+    --ink-line: #2c3650;
+    --ink-muted: #7d89a6;
+    --card: #ffffff;
+    --line: #dde0e8;
+    --muted: #6b7489;
+    --seal: #e3a008;
+    --live: #1f9d6b;
 }
 
 @keyframes textSlideInAnimation{
@@ -12,7 +22,7 @@
 }
 
 body{
-    background: linear-gradient(to bottom right, var(--SecondaryBackgroundColor) 10%, var(--PrimaryBackgroundColor) 90%);
+    background: var(--PrimaryBackgroundColor);
     background-size: cover;
     box-sizing: border-box;
     width: 100vw;
@@ -90,6 +100,10 @@ input, label{
 }
 
 #loginContainer, #signUpContainer{
+    background-color: var(--card);
+    padding: 5vmin;
+    border-radius: 3vmin;
+    box-shadow: 1vmin 1vmin 30px 0.2vmin var(--ink-line);
     position: absolute;
     left: 50%;
     top: 50%;
@@ -98,43 +112,54 @@ input, label{
     text-align: center;
 }
 
-#sidebar{
-    position: absolute;
-    width: 15vw;
-    height: 90vh;
-    left: 9.5vw;
-    top: 5vh;
-    transform: translateX(-50%);
-}
-
-#main{
-    display: block;
-    position: absolute;
-    width: 80vw;
-    height: 90vh;
-    left: 99%;
-    top: 5vh;
-    transform: translateX(-100%);
+#loginButton, #signUpButton{
+    width: 105%;
 }
 
 #main, #sidebar{
     border: 2px solid black;
-    border-radius: 20px;
     background-color: rgba(0,0,0,0.3);
 }
 
-#invites{
-    margin-left: auto;
-    width: 25%;
-    float: left;
+#main{
     box-sizing: border-box;
+    display: block;
+    position: absolute;
+    width: 75vw;
+    height: 100vh;
+    left: 100%;
+    transform: translateX(-100%);
+    border-radius: 20px 0px 0px 20px;
+}
+
+#sidebar{
+    box-sizing: border-box;
+    position: absolute;
+    width: 23vw;
+    height: 100vh;
+    border-radius: 0px 20px 20px 0px;
+    padding-top: 2vh;
+}
+
+#sidebar > *{
+    width: calc(0.8*23vw);
+    margin: auto;
     padding: 1.5vmin;
 }
 
-#invites input{
-    width: 80%;
+#sidebar input{
+    width: 90%;
 }
 
-#invites button{
+#sidebar button{
     width: fit-content;
+}
+
+#invites{
+    margin: auto;
+    box-sizing: border-box;
+}
+
+#outgoingRequests{
+    text-align: center;
 }

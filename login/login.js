@@ -1,6 +1,6 @@
-import * as API from './modules/APICalls.js';
-import { getCookie, setCookie } from './modules/cookies.js';
-import { decodeJWT } from './modules/handleJWT.js';
+import * as API from '../modules/APICalls.js';
+import { getCookie, setCookie } from '../modules/cookies.js';
+import { decodeJWT } from '../modules/handleJWT.js';
 
 const LOGIN_FORM = document.getElementById('loginForm'); 
 const LOGIN_BUTTON = document.getElementById('loginButton')

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="../style.css">
+    <script type="module" src="../index.js"></script>
+    <script type="module" defer src="main.js"></script>
+</head>
+<body>
+    <nav>
+        <ul>
+            <li><a href="../index.html">Welcome</a></li>
+            <li><a href="../download/download.html">Download</a></li>
+            <li><a href="../login/login.html">Login</a></li>
+            <li><a href="../creator/creator.html">Webpage Creator</a></li>
+            <li><a href="../about/about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <div id="container">
+        <div id="sidebar">
+            <div id="invites">
+                <button id="inviteButton">Invite a new user</button><br>
+                <input type="text" id="inviteJWT" placeholder="Invite link"><br>
+                <button id="copyInviteLink">Copy</button>
+            </div>
+    
+            <div id="outgoingRequests">
+                <input type="text" id="userID"><br>
+                <button id="sendFriendRequest">Send</button> 
+            </div>
+        </div>
+    
+        <div id="main">
+            <div id="friends">
+                <div id="IncomingRequests">
+                    
+                </div>
+    
+                <div id="friendList">
+    
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

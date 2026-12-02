@@ -1,6 +1,6 @@
-import * as API from "./modules/APICalls.js";
-import { getCookie, setCookie } from './modules/cookies.js';
-import { decodeJWT } from './modules/handleJWT.js';
+import * as API from "../modules/APICalls.js";
+import { getCookie, setCookie } from '../modules/cookies.js';
+import { decodeJWT } from '../modules/handleJWT.js';
 
 const USERNAME_INPUT = document.getElementById('username');
 const NICKNAME_INPUT = document.getElementById('nickname');
