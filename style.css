@@ -1,19 +1,12 @@
 :root{
     --PrimaryBackgroundColor: #f3f4f7;
-    --SecondaryBackgroundColor: #f2edff;
+    --SecondaryBackgroundColor: #dfdfdf;
     --DarkTextColor: #1a2133;
     --LightTextColor: #c9d0e0;
     --SurfaceColor: #1a172b; 
     --NavigationTextColor: #4073ff;
-    --ink: #141a2a;
-    --ink-2: #1d2539;
     --ink-line: #2c3650;
-    --ink-muted: #7d89a6;
     --card: #ffffff;
-    --line: #dde0e8;
-    --muted: #6b7489;
-    --seal: #e3a008;
-    --live: #1f9d6b;
 }
 
 @keyframes textSlideInAnimation{
@@ -88,6 +81,12 @@ input, label{
     cursor: pointer;
 }
 
+.icon{
+    width: 3vmin;
+}
+
+/* Texts */
+
 #welcomeTextContainer{
     position: absolute;
     left: 70%;
@@ -98,6 +97,15 @@ input, label{
     animation-name: textSlideInAnimation;
     animation-duration: 1s;
 }
+
+#aboutTextContainer{
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Logins */
 
 #loginContainer, #signUpContainer{
     background-color: var(--card);
@@ -112,54 +120,119 @@ input, label{
     text-align: center;
 }
 
-#loginButton, #signUpButton{
-    width: 105%;
+#loginContainer input, #signUpContainer input{
+    width: 100%;
+    box-sizing: border-box;
 }
 
 #main, #sidebar{
-    border: 2px solid black;
     background-color: rgba(0,0,0,0.3);
+    height: calc(100vh - 10vmin);
+    position: absolute;
+    top: 10vmin;
+    box-sizing: border-box;
 }
 
 #main{
-    box-sizing: border-box;
-    display: block;
-    position: absolute;
-    width: 75vw;
-    height: 100vh;
-    left: 100%;
-    transform: translateX(-100%);
-    border-radius: 20px 0px 0px 20px;
+    width: calc(100vw - 10vmin);
+    left: 10vmin;
+    transition: width 1s, left 1s;
 }
 
+/* Sidebar */
+
 #sidebar{
-    box-sizing: border-box;
-    position: absolute;
-    width: 23vw;
-    height: 100vh;
-    border-radius: 0px 20px 20px 0px;
+    width: 10vmin;
+    background-color: var(--SecondaryBackgroundColor);
     padding-top: 2vh;
+    transition: width 1s;
 }
 
 #sidebar > *{
-    width: calc(0.8*23vw);
-    margin: auto;
-    padding: 1.5vmin;
+    width: calc(100% - 4.5vmin);
+    margin-left: 1.5vmin;
+    padding: 1.5vmin 0 1.5vmin 0;
+    box-sizing: border-box;
+    visibility: collapse;
 }
 
 #sidebar input{
-    width: 90%;
+    width: 100%;
 }
 
 #sidebar button{
     width: fit-content;
+    font-size: 2vmin;
+    cursor: pointer;
 }
 
-#invites{
-    margin: auto;
-    box-sizing: border-box;
+#openSidebarButton{
+    width: 6vmin;
+    height: 6vmin;
+    display: flex;
+    padding: 1.5vmin;
+    justify-content: center;
+    align-items: center;
+    margin-left: 1.5vmin;
+    visibility: visible;
+    cursor: pointer;
 }
 
-#outgoingRequests{
-    text-align: center;
+/* Messages */
+
+#messageBar{
+    display: flex;
+    align-items: center;
+    width: 90%;
+    height: 6vh;
+    position: absolute;
+    left: 50%;
+    top: 88%;
+    transform: translateX(-50%);
+    background-color: var(--PrimaryBackgroundColor);
+    border-radius: 10px;
+}
+
+#textInput{
+    border: none;
+    border-radius: 10px;
+    background-color: var(--PrimaryBackgroundColor);
+    width: 95%;
+    height: 100%;
+    font-size: 3.5vmin;
+    margin:0;
+    padding: 0;
+}
+
+#textInput:focus{
+    outline: none;
+}
+
+#sendButton{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 4%;
+    height: 80%;
+    border: none;
+    background-color: var(--SecondaryBackgroundColor);
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#sendIcon{
+    width: 3vmin;
+}
+
+/* Chat */
+
+#chat{
+    position: absolute;
+    width: 90%;
+    height: 70vh;
+    left: 50%;
+    top: calc(50% - 5vmin);
+    transform: translate(-50%, -50%);
+    border-radius: 10px;
+    background-color: var(--PrimaryBackgroundColor);
 }
